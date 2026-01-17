@@ -1,0 +1,3 @@
+a = "Rajat"
+b = a[-4:-1]
+print(b)
